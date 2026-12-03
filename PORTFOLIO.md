@@ -1,8 +1,8 @@
-# Obada Al Tarazi — Portfolio Hub
+# Obada Altarazi — Portfolio Hub
 
 Public portfolio index for **university / scholarship review** and professional evaluation.
 
-**Author:** Obada Al Tarazi ([@obadatarazi](https://github.com/obadatarazi))  
+**Author:** Obada Altarazi ([@obadatarazi](https://github.com/obadatarazi))  
 **Co-author / studio:** [CupCoding](https://cupcoding.com)  
 **Published:** 2026-10-27
 
@@ -37,6 +37,7 @@ WordPress client sites are published as **custom theme + custom plugins only** (
 
 ### Apps / systems
 - [iot-discovery](https://github.com/obadatarazi/iot-discovery) — IoT discovery (JS + Python + Swift)
+- [laravel-rust-base](https://github.com/obadatarazi/laravel-rust-base) — Laravel for Rust API starter *(new)*
 - [parkour_syria](https://github.com/obadatarazi/parkour_syria) — full-stack community platform
 - [lg-ambient-screen](https://github.com/obadatarazi/lg-ambient-screen) — LG / ambient screen
 - [yps-network-eu](https://github.com/obadatarazi/yps-network-eu) — YPS Network EU
@@ -68,7 +69,7 @@ These describe **role, stack, dates, and impact**. Source remains private to pro
 
 Commits and READMEs attribute:
 
-- **Author:** Obada Al Tarazi (`@obadatarazi`)
+- **Author:** Obada Altarazi (`@obadatarazi`)
 - **Co-author:** CupCoding (`info@cupcoding.com`)
 
 ## Contact

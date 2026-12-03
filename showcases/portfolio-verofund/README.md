@@ -8,7 +8,7 @@ This is a **portfolio showcase** repository. Source code is private (client / co
 
 | Field | Value |
 |---|---|
-| **Author** | Obada Al Tarazi ([@obadatarazi](https://github.com/obadatarazi)) |
+| **Author** | Obada Altarazi ([@obadatarazi](https://github.com/obadatarazi)) |
 | **Co-author / studio** | CupCoding |
 | **Role** | Lead engineer — platform structure, auth, client-facing flows, docs |
 | **Created** | 2026-02-13 |

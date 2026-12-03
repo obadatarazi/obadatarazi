@@ -10,7 +10,7 @@ This is a **portfolio showcase** repository. Source code is private (client / co
 
 | Field | Value |
 |---|---|
-| **Author** | Obada Al Tarazi ([@obadatarazi](https://github.com/obadatarazi)) |
+| **Author** | Obada Altarazi ([@obadatarazi](https://github.com/obadatarazi)) |
 | **Co-author / studio** | CupCoding |
 | **Role** | Full-stack + Swift companion work |
 | **Created** | 2026-10-23 |
