@@ -98,7 +98,7 @@ Commercial systems. Role, stack, and impact are documented; **code stays private
 
 ## Stack
 
-`Laravel` · `PHP` · `WordPress` · `WooCommerce` · `React` · `TypeScript` · `Node` · `Python` · `Swift` · `MySQL` · `REST APIs` · GitLab CI · VPS / Hostinger ops
+`Laravel` · `Rust` · `PHP` · `WordPress` · `WooCommerce` · `React` · `TypeScript` · `Node` · `Python` · `Swift` · `MySQL` · `REST APIs` · GitLab CI · VPS / Hostinger ops
 
 ## Contact
 
